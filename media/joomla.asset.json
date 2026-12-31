@@ -1,0 +1,20 @@
+{
+  "$schema": "https://joomla.org/schema/json/joomla.asset.json",
+  "name": "com_dbexporter",
+  "version": "1.0.2",
+  "description": "DB Exporter admin assets",
+  "license": "GPL-2.0-or-later",
+  "assets": [
+    {
+      "name": "com_dbexporter.admin",
+      "type": "script",
+      "uri": "com_dbexporter/admin.js",
+      "dependencies": ["core"]
+    },
+    {
+      "name": "com_dbexporter.admin",
+      "type": "style",
+      "uri": "com_dbexporter/admin.css"
+    }
+  ]
+}

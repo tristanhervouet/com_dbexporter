@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="5.0" method="upgrade">
+    <name>COM_DBEXPORTER</name>
+    <author>DB Exporter Team</author>
+    <creationDate>2026-01-01</creationDate>
+    <copyright>Copyright (C) 2026 DB Exporter. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>support@example.com</authorEmail>
+    <authorUrl>www.example.com</authorUrl>
+    <version>1.0.4</version>
+    <description>COM_DBEXPORTER_DESCRIPTION</description>
+    <namespace path="src/">Joomla\Component\DBExporter</namespace>
+    <scriptfile>script.php</scriptfile>
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+    <files folder="site">
+        <folder>language</folder>
+    </files>
+    <media folder="media" destination="com_dbexporter">
+        <folder>css</folder>
+        <folder>js</folder>
+        <file>joomla.asset.json</file>
+    </media>
+    <administration>
+        <menu link="option=com_dbexporter&amp;view=exports">COM_DBEXPORTER_MENU</menu>
+        <files folder="admin">
+            <file>access.xml</file>
+            <folder>forms</folder>
+            <folder>language</folder>
+            <folder>layouts</folder>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+    </administration>
+    <changelogurl>https://example.com/changelog</changelogurl>
+    <updateservers>
+        <server type="extension" name="DB Exporter Updates">https://example.com/updates.xml</server>
+    </updateservers>
+</extension>
